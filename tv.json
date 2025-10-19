@@ -204,6 +204,9 @@
 {"id": "sts1h",
 "m3u8": "https://jall.pages.dev/?url=https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/output/index.mpd&keyId=400131994b445d8c8817202248760fda&key=2d56cb6f07a75b9aff165d534ae2bfc4"},
 
+{"id": "HSHi1",
+"m3u8": "https://livetv-push.hotstar.com/dash/live/2002466-b/sshindiwv/master.mpd?%7CCookie=hdntl=exp=1760930001~acl=*sshindi*~id=dde37bd8ce49047bd43a71db28f8d6ba~data=hdntl~hmac=01e56db4d3ae2061a9f0d310ba939e18242aea2c91284a290496c4c426b61d7e&User-agent=Mozilla/5.0%20(X11;%20Linux%20x86_64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/124.0.0.0%20Safari/537.36&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=fe7718fbb3fb4ba78c07cc0f578744e6:624e24b1843b459fab0a949609416f0d"},
+
 {"id": "sts2h",
 "m3u8": "https://tvgo.neocities.org/APPTV/jspo?id=Star2%20Hindi"},
 {"id": "sts2h1",
